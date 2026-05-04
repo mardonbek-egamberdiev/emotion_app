@@ -1,0 +1,5 @@
+opencv-python
+deepface
+pygame
+numpy
+tf-keras
